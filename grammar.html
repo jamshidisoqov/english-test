@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grammar | Learn English Easily</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Learn English Easily</a>
+      <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="vocabulary.html">Vocabulary</a></li>
+        <li><a href="grammar.html">Grammar</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="page-header">
+      <h1>Grammar</h1>
+      <p>Essential English grammar topics</p>
+    </section>
+    <section class="grammar-content" id="grammar-content"></section>
+  </main>
+  <footer><p>&copy; 2025 Learn English Easily</p></footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script>
+    document.getElementById("grammar-content").innerHTML = GRAMMAR_TOPICS.map(g =>
+      `<article class="grammar-card accordion"><div class="grammar-header"><h2>${g.title}</h2><span class="toggle">+</span></div><div class="grammar-body"><p>${g.rule}</p><p class="formula">${g.structure}</p><ul>${g.examples.map(e => `<li>${e}</li>`).join("")}</ul></div></article>`
+    ).join("");
+    document.querySelectorAll(".accordion").forEach(el => {
+      el.querySelector(".grammar-header").addEventListener("click", () => el.classList.toggle("open"));
+    });
+  </script>
+</body>
+</html>

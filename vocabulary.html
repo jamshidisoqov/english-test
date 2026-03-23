@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vocabulary | Learn English Easily</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Learn English Easily</a>
+      <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="vocabulary.html">Vocabulary</a></li>
+        <li><a href="grammar.html">Grammar</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="page-header">
+      <h1>Vocabulary</h1>
+      <p>Search and browse 1000 English words with Uzbek translations</p>
+    </section>
+    <section class="vocab-controls">
+      <input type="text" id="vocab-search" placeholder="Search words..." class="search-input">
+      <select id="vocab-category" class="filter-select">
+        <option value="">All categories</option>
+      </select>
+      <span class="word-counter" id="word-counter">0 words</span>
+    </section>
+    <section class="vocabulary-list" id="vocabulary-list"></section>
+    <section class="pagination" id="pagination"></section>
+  </main>
+  <footer><p>&copy; 2025 Learn English Easily</p></footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/vocabulary.js"></script>
+</body>
+</html>

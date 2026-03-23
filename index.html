@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn English Easily</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Learn English Easily</a>
+      <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="vocabulary.html">Vocabulary</a></li>
+        <li><a href="grammar.html">Grammar</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Learn English Easily</h1>
+      <p>Master English with vocabulary, grammar, quizzes, and fun games. Start your journey today.</p>
+      <div class="hero-links">
+        <a href="vocabulary.html" class="btn">Vocabulary</a>
+        <a href="quiz.html" class="btn">Quiz</a>
+        <a href="games.html" class="btn">Games</a>
+      </div>
+    </section>
+    <section class="features">
+      <h2>What We Offer</h2>
+      <div class="features-grid" id="features-grid"></div>
+    </section>
+    <section class="news">
+      <h2>English Tips & News</h2>
+      <div class="news-grid" id="news-grid"></div>
+    </section>
+    <section class="stats">
+      <div class="stats-grid">
+        <div class="stat"><span class="stat-num">1000+</span><span>Words</span></div>
+        <div class="stat"><span class="stat-num">40</span><span>Quiz Questions</span></div>
+        <div class="stat"><span class="stat-num">4</span><span>Mini Games</span></div>
+        <div class="stat"><span class="stat-num">6</span><span>Grammar Topics</span></div>
+      </div>
+    </section>
+    <section class="testimonials">
+      <h2>What Learners Say</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card"><p>"Simple and effective. I improved my vocabulary quickly."</p></div>
+        <div class="testimonial-card"><p>"The quiz feature is great for practice."</p></div>
+        <div class="testimonial-card"><p>"Clean design and easy to use. Highly recommended."</p></div>
+      </div>
+    </section>
+  </main>
+  <footer><p>&copy; 2025 Learn English Easily</p></footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script>
+    const features = ["Vocabulary Builder", "Grammar Lessons", "Interactive Quiz", "Flashcards", "Typing Trainer", "Pronunciation Practice UI"];
+    document.getElementById("features-grid").innerHTML = features.map(f => `<div class="feature-card"><h3>${f}</h3></div>`).join("");
+    document.getElementById("news-grid").innerHTML = NEWS_ITEMS.map(n => `<article class="news-card"><span class="badge">${n.category}</span><h3>${n.title}</h3><p>${n.desc}</p><span class="date">${n.date}</span></article>`).join("");
+  </script>
+</body>
+</html>

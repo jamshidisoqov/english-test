@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games | Learn English Easily</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Learn English Easily</a>
+      <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="vocabulary.html">Vocabulary</a></li>
+        <li><a href="grammar.html">Grammar</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="games.html">Games</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="page-header">
+      <h1>Games</h1>
+      <p>Learn English through interactive mini games</p>
+    </section>
+    <section class="games-grid">
+      <div class="game-card">
+        <h2>Flashcard Vocabulary</h2>
+        <div class="flashcard-area">
+          <div class="flashcard" id="flashcard">
+            <div class="flashcard-front"><span id="flash-word">Hello</span></div>
+            <div class="flashcard-back"><span id="flash-translation">Salom</span></div>
+          </div>
+          <div class="flashcard-controls">
+            <button class="btn btn-sm" id="flash-prev">Prev</button>
+            <button class="btn btn-sm" id="flash-flip">Flip</button>
+            <button class="btn btn-sm" id="flash-next">Next</button>
+            <button class="btn btn-sm" id="flash-random">Random</button>
+          </div>
+        </div>
+      </div>
+      <div class="game-card">
+        <h2>Typing Trainer</h2>
+        <div class="typing-area">
+          <p class="typing-prompt" id="typing-prompt">Hello</p>
+          <input type="text" id="typing-input" placeholder="Type here..." class="typing-input">
+          <p class="typing-result" id="typing-result"></p>
+          <button class="btn btn-sm" id="typing-next">Next</button>
+        </div>
+      </div>
+      <div class="game-card">
+        <h2>Pronunciation Practice</h2>
+        <div class="pronunciation-area">
+          <p class="pronounce-word" id="pronounce-word">Book</p>
+          <button class="btn" id="pronounce-start">Start Practice</button>
+          <div class="pronounce-listening" id="pronounce-listening">Listening...</div>
+          <p class="pronounce-feedback" id="pronounce-feedback"></p>
+        </div>
+      </div>
+      <div class="game-card">
+        <h2>Word Match</h2>
+        <div class="match-area">
+          <div class="match-pairs" id="match-pairs"></div>
+          <p class="match-status" id="match-status"></p>
+          <button class="btn btn-sm" id="match-reset">New Round</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><p>&copy; 2025 Learn English Easily</p></footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/games.js"></script>
+</body>
+</html>
